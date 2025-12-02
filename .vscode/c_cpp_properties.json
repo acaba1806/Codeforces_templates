@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/fakyc/scoop/apps/mingw/current/include/c++/**",
+                "C:/Users/fakyc/scoop/apps/mingw/current/x86_64-w64-mingw32/include/**",
+                "C:/Users/fakyc/scoop/apps/mingw/current/include/**"
+            ],
+            "defines": [],
+            "windowsSdkVersion": "",
+            "compilerPath": "C:/Users/fakyc/scoop/apps/mingw/current/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-gcc-x64"
+        }
+    ],
+    "version": 4
+}
